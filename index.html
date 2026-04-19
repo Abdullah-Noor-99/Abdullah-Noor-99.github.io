@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Abdullah Noor | AI & Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --header-bg:#2b2b2b;
+  --accent:#14a085;
+  --accent-dark:#0e7a65;
+  --body-bg:#f5f5f5;
+  --white:#fff;
+  --text:#444;
+  --text-dark:#1e1e1e;
+  --text-muted:#777;
+  --border:#e2e2e2;
+  --sans:'Roboto',sans-serif;
+}
+body{font-family:var(--sans);background:var(--body-bg);color:var(--text);font-size:15px;line-height:1.6;min-height:100vh;display:flex;flex-direction:column;}
+
+/* ── HEADER ── */
+header{background:var(--header-bg);color:#fff;padding:2.8rem 0 2.3rem;}
+.header-inner{max-width:860px;margin:0 auto;padding:0 2.5rem;display:flex;align-items:center;gap:2rem;flex-wrap:wrap;}
+.avatar{width:80px;height:80px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:700;color:#fff;flex-shrink:0;}
+.header-text{flex:1;}
+.header-name{font-size:2.4rem;font-weight:700;line-height:1.1;letter-spacing:-0.01em;}
+.header-subtitle{font-size:1rem;font-weight:300;color:rgba(255,255,255,0.6);margin-top:0.3rem;}
+.header-contact{display:flex;flex-wrap:wrap;gap:0.35rem 1.3rem;margin-top:0.9rem;}
+.header-contact a{color:rgba(255,255,255,0.72);text-decoration:none;font-size:0.83rem;display:inline-flex;align-items:center;gap:0.4rem;}
+.header-contact a:hover{color:#fff;}
+.header-contact a i{color:var(--accent);}
+
+/* ── PAGE ── */
+.page{max-width:860px;margin:0 auto;padding:2.5rem 2.5rem 4rem;flex:1;}
+
+/* ── SECTION ── */
+.section{margin-bottom:2.6rem;}
+.section-title{font-size:0.72rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent-dark);border-bottom:2px solid var(--accent);padding-bottom:0.38rem;margin-bottom:1.5rem;}
+
+/* About */
+.about-text{font-size:0.93rem;color:#555;line-height:1.8;}
+
+/* ── ENTRY ── */
+.entry{background:var(--white);border:1px solid var(--border);border-radius:4px;padding:1.3rem 1.5rem;margin-bottom:1rem;}
+.entry:last-child{margin-bottom:0;}
+.entry-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:0.1rem;}
+.entry-title{font-size:0.98rem;font-weight:700;color:var(--text-dark);}
+.entry-date{font-size:0.75rem;color:var(--accent-dark);background:#e6f4f1;padding:2px 11px;border-radius:20px;white-space:nowrap;font-weight:500;margin-top:2px;}
+.entry-role{font-size:0.845rem;font-weight:500;color:var(--accent);margin-bottom:0.15rem;}
+.entry-loc{font-size:0.78rem;color:var(--text-muted);margin-bottom:0.55rem;display:flex;align-items:center;gap:0.3rem;}
+.entry-links{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:0.55rem;}
+.entry-link{font-size:0.78rem;color:var(--accent-dark);text-decoration:none;display:inline-flex;align-items:center;gap:0.3rem;}
+.entry-link:hover{text-decoration:underline;}
+.entry-link i{font-size:0.7rem;}
+.entry-desc{font-size:0.875rem;color:#666;line-height:1.68;margin-bottom:0.6rem;}
+.entry-bullets{list-style:none;display:flex;flex-direction:column;gap:0.35rem;}
+.entry-bullets li{font-size:0.875rem;color:#555;padding-left:1.1rem;position:relative;line-height:1.62;}
+.entry-bullets li::before{content:'▸';position:absolute;left:0;color:var(--accent);font-size:0.72rem;top:4px;}
+
+/* ── SKILLS GRID ── */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;}
+.skill-card{background:var(--white);border:1px solid var(--border);border-radius:4px;padding:1rem 1.1rem;}
+.skill-card-name{font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:0.6rem;}
+.skill-pills{display:flex;flex-wrap:wrap;gap:0.3rem;}
+.skill-pill{background:rgba(20,160,133,0.12);color:var(--accent-dark);font-size:0.73rem;padding:3px 9px;border-radius:3px;border:1px solid rgba(20,160,133,0.3);font-weight:400;}
+
+/* ── FOOTER ── */
+footer{background:var(--header-bg);color:rgba(255,255,255,0.4);text-align:center;padding:1.1rem;font-size:0.78rem;}
+footer a{color:rgba(255,255,255,0.55);text-decoration:none;}
+footer a:hover{color:#fff;}
+
+@media(max-width:600px){
+  .header-inner{flex-direction:column;gap:1rem;}
+  .page{padding:1.5rem 1.2rem 3rem;}
+  .skills-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="avatar">AN</div>
+    <div class="header-text">
+      <div class="header-name">Abdullah Noor</div>
+      <div class="header-subtitle">AI / ML Engineer &amp; Full Stack Developer</div>
+      <div class="header-contact">
+        <a href="mailto:abdullahnoor78910@gmail.com"><i class="fas fa-envelope"></i>abdullahnoor78910@gmail.com</a>
+        <a href="tel:+923068707429"><i class="fas fa-phone"></i>+92-306-8707429</a>
+        <a href="https://github.com/Abdullah-Noor-99" target="_blank"><i class="fab fa-github"></i>Github - Abdullah Noor</a>
+        <a href="https://linkedin.com/in/abdullahnoor9" target="_blank"><i class="fab fa-linkedin"></i>Linkedin - Abdullah Noor</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- About -->
+  <section class="section">
+    <div class="section-title">About Me</div>
+    <p class="about-text">I am a Computer Science undergraduate at LUMS with hands-on experience in Generative AI, RAG architectures, and full-stack web development. Skilled in building LLM-driven systems, deploying production-grade APIs with FastAPI and Neo4j, and delivering end-to-end MERN stack applications. Passionate about applying deep learning and NLP to solve real-world problems.</p>
+  </section>
+
+  <!-- Education -->
+  <section class="section">
+    <div class="section-title">Education</div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Lahore University of Management Sciences — LUMS</div>
+        <div class="entry-date">Sep 2022 – May 2026</div>
+      </div>
+      <div class="entry-role">Bachelor of Science in Computer Science</div>
+      <div class="entry-loc"><i class="fas fa-map-marker-alt" style="font-size:0.7rem;color:#bbb;"></i>Lahore, Pakistan</div>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section class="section">
+    <div class="section-title">Work Experience</div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Devsinc</div>
+        <div class="entry-date">Jul 2025 – Aug 2025</div>
+      </div>
+      <div class="entry-role">AI / ML Intern</div>
+      <div class="entry-loc"><i class="fas fa-map-marker-alt" style="font-size:0.7rem;color:#bbb;"></i>Lahore, Pakistan</div>
+      <ul class="entry-bullets">
+        <li>Engineered an LLM-driven RAG orchestrator to dynamically route queries between retrieval and analytical workflows, achieving 80%+ response accuracy.</li>
+        <li>Designed a dual-database architecture with GraphQL to transform raw CSV/JSON data into structured representations, resulting in 5× faster query performance.</li>
+        <li>Delivered a multi-modal (text and voice) conversational prototype within a two-week sprint, integrating search, analysis, and visual insights for real-estate decision support.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section">
+    <div class="section-title">Projects</div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Pakistani Legal Chatbot</div>
+        <div class="entry-date">Sep 2025 – May 2026</div>
+      </div>
+      <!-- <div class="entry-role">Developer · MERN + FastAPI + Neo4j</div> -->
+      <div class="entry-links">
+        <a class="entry-link" href="http://161.118.234.4/" target="_blank"><i class="fas fa-external-link-alt"></i> Deployed App</a>
+        <!-- <a class="entry-link" href="http://161.118.234.4/" target="_blank"><i class="fas fa-globe"></i> Deployed App</a> -->
+        <!-- <a class="entry-link" href="https://github.com/abdullahnoor" target="_blank"><i class="fab fa-github"></i> GitHub</a> -->
+      </div>
+      <p class="entry-desc">An AI-powered legal assistant for Pakistani law that leverages Retrieval-Augmented Generation (RAG) to deliver accurate legal reasoning along with relevant case citations.</p>
+      <ul class="entry-bullets">
+        <li>Designed a context-aware RAG pipeline with LangGraph and Neo4j to differentiate statutes from case law, improving legal reasoning precision.</li>
+        <li>Deployed as a secure FastAPI microservice within a MERN stack application with role-based access control for Lawyers, Academics, and the Public.</li>
+        <li>Handled security vulnerabilities using the STRIDE framework and static analysis with SonarQube.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">UniTrade Marketplace</div>
+        <div class="entry-date">Jan 2025 – May 2025</div>
+      </div>
+      <div class="entry-links">
+        <a class="entry-link" href="https://group-4-nu.vercel.app/login" target="_blank"><i class="fas fa-external-link-alt"></i> Deployed App</a>
+        <!-- <a class="entry-link" href="https://group-4-nu.vercel.app/login" target="_blank"><i class="fas fa-globe"></i> Deployed App</a> -->
+      </div>
+      <p class="entry-desc">A university-exclusive peer-to-peer marketplace for LUMS students and faculty to buy and sell campus goods.</p>
+      <ul class="entry-bullets">
+        <li>Built end-to-end features including user profiles, product listings, wishlists, reviews, and an admin dashboard using MongoDB, Express, React, and Node.js.</li>
+        <li>Collaborated in an Agile 5-member team using GitHub for version control, code reviews, and sprint-based development.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Deep Learning, ML &amp; NLP Projects</div>
+        <div class="entry-date">Jan 2024 – May 2026</div>
+      </div>
+      <div class="entry-role">Researcher &amp; Developer</div>
+      <ul class="entry-bullets">
+        <li><strong>News Article Classification:</strong> Scraped multi-source news data and built classification pipelines (Neural Networks, Naive Bayes), achieving 95%+ accuracy.</li>
+        <li><strong>SLM Fine-Tuning:</strong> Fine-tuned a Small Language Model for domain-specific summarisation on curated, high-noise datasets; evaluated with F1/F2 scores.</li>
+        <li>Implemented LSTM, Transformer, and Diffusion-based architectures for NLP tasks (text generation, summarisation) and Computer Vision (denoising, inpainting).</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <div class="entry-title">Introduction to BlockChain Technologies</div>
+        <div class="entry-date">Sep 2025 – Dec 2025</div>
+      </div>
+      <div class="entry-role">Researcher &amp; Developer</div>
+      <ul class="entry-bullets">
+        <li>Acquired a foundational understanding of distributed ledger technologies, consensus mechanisms (PoW, PoS), and cryptographic authentication protocols.</li>
+        <li>Developed and deployed smart contracts in Solidity language, gaining hands-on experience with Ethereum state management and transaction structures.</li>
+        <li>Analyzed blockchain architecture through Bitcoin and Ethereum case studies, while evaluating applications in DeFi, supply chain, and digital identity.</li>
+      </ul>
+    </div>
+
+        
+  </section>
+
+  <!-- Technical Skills -->
+  <section class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-card-name">Languages</div>
+        <div class="skill-pills">
+          <span class="skill-pill">Python</span>
+          <span class="skill-pill">C</span>
+          <span class="skill-pill">C++</span>
+          <span class="skill-pill">JavaScript</span>
+          <span class="skill-pill">TypeScript</span>
+          <span class="skill-pill">Haskell</span>
+          <span class="skill-pill">SQL</span>
+          <span class="skill-pill">Solidity</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-name">Frameworks &amp; Libraries</div>
+        <div class="skill-pills">
+          <span class="skill-pill">React</span>
+          <span class="skill-pill">Node.js</span>
+          <span class="skill-pill">Express</span>
+          <span class="skill-pill">FastAPI</span>
+          <span class="skill-pill">PyTorch</span>
+          <span class="skill-pill">scikit-learn</span>
+          <span class="skill-pill">pandas</span>
+          <span class="skill-pill">LangGraph</span>
+        </div>
+      </div>
+      
+      <div class="skill-card">
+        <div class="skill-card-name">Tools &amp; Databases</div>
+        <div class="skill-pills">
+          <span class="skill-pill">MongoDB</span>
+          <span class="skill-pill">Neo4j</span>
+          <span class="skill-pill">Docker</span>
+          <span class="skill-pill">SonarQube</span>
+          <span class="skill-pill">Git</span>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  Abdullah Noor &nbsp;·&nbsp; <a href="mailto:abdullahnoor78910@gmail.com">abdullahnoor78910@gmail.com</a>
+</footer>
+
+</body>
+</html>
